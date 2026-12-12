@@ -18,3 +18,23 @@ export const navItems: { id: PageId; label: string }[] = [
   { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },
 ]
+
+export const pagePaths: Record<PageId, string> = {
+  home: '/pages/home/',
+  catalogue: '/pages/spare-parts-catalogue/',
+  brands: '/pages/machinery-brands/',
+  solutions: '/pages/industrial-solutions/',
+  about: '/pages/about-us/',
+  contact: '/pages/contact-us/',
+}
+
+export const navigateBrowser: Navigate = (page, params = {}) => {
+  const url = new URL(pagePaths[page], window.location.origin)
+
+  if (params.query) url.searchParams.set('query', params.query)
+  if (params.brand) url.searchParams.set('brand', params.brand)
+  if (params.category) url.searchParams.set('category', params.category)
+  if (params.inquiry?.length) url.searchParams.set('inquiry', params.inquiry.join(','))
+
+  window.location.assign(`${url.pathname}${url.search}${url.hash}`)
+}
