@@ -12,10 +12,9 @@ export const company = {
   country: 'Sri Lanka',
   logo: images.logo,
   facebook: 'https://www.facebook.com/pathmasirient/',
-  // TODO: replace with the real numbers and address
-  phone: '+94 XX XXX XXXX',
-  whatsapp: '94000000000',
-  email: 'info@your-domain.lk',
+  phone: '+94 70 283 8356',
+  whatsapp: '94702838356',
+  email: 'pathmasirient@yahoo.com',
   address: 'Sri Lanka',
   hours: 'Mon – Sat, business hours',
 }

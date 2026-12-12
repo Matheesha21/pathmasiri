@@ -1,0 +1,1 @@
+import{l as e}from"./productService-CYkja8sy.js";function t(t){let n=e.filter(e=>e.brand===t);return{models:n,partNumbers:new Set(n.flatMap(e=>e.filters.map(e=>e.partNumber))).size}}export{t};

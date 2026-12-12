@@ -1,4 +1,4 @@
-import{E as e,h as t,t as n,u as r,w as i}from"./client-Dcjfynvk.js";import{n as a}from"./iJ3TjZeJE8QRCYTXwbkLuS.frame-C53hiAtR.js";var o=`import React from 'react'
+import{E as e,h as t,t as n,u as r,w as i}from"./client-Dz_yn6CZ.js";import{n as a}from"./iJ3TjZeJE8QRCYTXwbkLuS.frame-Bax-UrBd.js";var o=`import React from 'react'
 
 import type { Navigate } from '../shared/app/routes'
 import { SiteHeader } from '../shared/components/layout/SiteHeader'
@@ -43,9 +43,9 @@ export default function Contact(props: Props) {
 export const args = {
   state: 'default',
   inquiry: [],
-  phone: '+94 XX XXX XXXX',
-  whatsapp: '94000000000',
-  email: 'info@your-domain.lk',
+  phone: '+94 70 283 8356',
+  whatsapp: '94702838356',
+  email: 'pathmasirient@yahoo.com',
   address: 'Sri Lanka',
 }
 

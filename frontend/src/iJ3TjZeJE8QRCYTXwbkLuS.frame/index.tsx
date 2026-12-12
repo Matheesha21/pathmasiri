@@ -43,9 +43,9 @@ export default function Contact(props: Props) {
 export const args = {
   state: 'default',
   inquiry: [],
-  phone: '+94 XX XXX XXXX',
-  whatsapp: '94000000000',
-  email: 'info@your-domain.lk',
+  phone: '+94 70 283 8356',
+  whatsapp: '94702838356',
+  email: 'pathmasirient@yahoo.com',
   address: 'Sri Lanka',
 }
 

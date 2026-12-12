@@ -1,4 +1,4 @@
-import{E as e,h as t,t as n,u as r,w as i}from"./client-Dcjfynvk.js";import{n as a}from"./qU1ALRP59493krVTmFNXL3.frame-CEi66eif.js";var o=`import React from 'react'
+import{E as e,h as t,t as n,u as r,w as i}from"./client-Dz_yn6CZ.js";import{n as a}from"./qU1ALRP59493krVTmFNXL3.frame-BUn2Demt.js";var o=`import React from 'react'
 import { ArrowRight } from 'lucide-react'
 
 import { SiteHeader } from '../shared/components/layout/SiteHeader'
